@@ -1,3 +1,19 @@
+v9.1.0.0
+Optimizer: My teams tab, two modes, gear changes greyed
+Smart Battle Demon Lord is back, with NEW SEED IF TOO LOW (a weak seed is replayed, the key is kept)
+Demon Lord: a goal for each key, Max seeds, a new help
+Smart Battle window closed when the next battle has no Smart Battle
+Smart Battle Manual button: a message when the bot is running
+Soul Altar: champions added by batch from the Roster and the Master Vault, by rank and rarity, each one ticked
+Soul Altar: Buy Split Souls switch; Soul Merchant: Split Souls bought first
+Campaign: the difficulty is read before switching (Hard and Brutal no longer mixed up)
+Tavern: champions' rarity read again (Raid 12.0), the "Increase Champion's Level" daily is done again
+Tag Team Bazaar: the item checked is bought again
+Inbox: artifacts of a prize found again (Raid 12.0)
+Schedule & Switch: the account found on Plarium Play's screen, even when its menu is not seen
+Summon: champions go to the collection when the Reserve Vault is not unlocked
+Tutorial: the Champion Chase window is no longer taken for a promotion
+Licence: a console line when the subscription's payment failed
 v9.0.5.0
 Raid 12.0 supported
 Schedule & Switch: account switching fixed when Plarium Play's menu is drawn late or elsewhere
