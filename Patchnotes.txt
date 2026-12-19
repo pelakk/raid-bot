@@ -1,3 +1,19 @@
+v9.1.1.0
+Smart Battle: the simulator is back (missing in 9.1.0.0), the seeds are simulated before being played
+Smart Battle on the Demon Lord: Premium licence only
+Smart Battle Demon Lord: the window shows the variant played and what it must reach
+Smart Battle Hydra: damage skills before A1 when an ally is eaten
+Campaign & Dungeons: a line without champions to replace no longer stops the other lines
+Reserve Vault: the Tavern, the farming bench and the Portal move champions in and out of it again
+Farming: the bench is taken out of the Reserve Vault with Champion Training too
+Inbox: skill tomes, reroll items, gems and all Forge items collected
+Mastery quest: the mastery is unlocked again
+Maintenance message: Raid restarted when Re-log in has no effect
+Live Arena: no loop when the tokens run out in the reset hour
+Portal: Summon switch, no Full, Report and Close no longer covered
+Tutorial: the Loyalty window and the clan chat no longer block a new account
+The top of every RSLBot window stays on a screen
+Guide: Demon Lord chapter with Smart Battle
 v9.1.0.0
 Optimizer: My teams tab, two modes, gear changes greyed
 Smart Battle Demon Lord is back, with NEW SEED IF TOO LOW (a weak seed is replayed, the key is kept)
